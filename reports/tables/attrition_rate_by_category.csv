@@ -1,0 +1,41 @@
+feature,value,attrition_rate_pct
+OverTime,No,12.08
+OverTime,Yes,27.07
+BusinessTravel,Non-Travel,12.06
+BusinessTravel,Travel_Frequently,22.73
+BusinessTravel,Travel_Rarely,15.05
+Department,Human Resources,31.67
+Department,Research & Development,14.92
+Department,Sales,16.99
+JobRole,Healthcare Representative,17.65
+JobRole,Human Resources,30.0
+JobRole,Laboratory Technician,12.85
+JobRole,Manager,16.07
+JobRole,Manufacturing Director,14.71
+JobRole,Research Director,14.29
+JobRole,Research Scientist,15.76
+JobRole,Sales Executive,13.41
+JobRole,Sales Representative,22.5
+MaritalStatus,Divorced,10.94
+MaritalStatus,Married,14.75
+MaritalStatus,Single,22.25
+EducationField,Human Resources,23.08
+EducationField,Life Sciences,15.38
+EducationField,Marketing,16.04
+EducationField,Medical,17.57
+EducationField,Other,11.39
+EducationField,Technical Degree,17.19
+Gender,Female,15.59
+Gender,Male,16.75
+JobSatisfaction,1,26.92
+JobSatisfaction,2,17.32
+JobSatisfaction,3,13.62
+JobSatisfaction,4,11.83
+WorkLifeBalance,1,24.39
+WorkLifeBalance,2,19.48
+WorkLifeBalance,3,15.16
+WorkLifeBalance,4,10.88
+StockOptionLevel,0,20.88
+StockOptionLevel,1,14.31
+StockOptionLevel,2,8.33
+StockOptionLevel,3,10.0
